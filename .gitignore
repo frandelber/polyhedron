@@ -1,0 +1,13 @@
+# Compiled binaries and build artifacts
+*.out
+*.o
+*.obj
+*.d
+*.so
+*.a
+
+# Editor and OS files
+*~
+*.swp
+.vscode/
+.DS_Store
